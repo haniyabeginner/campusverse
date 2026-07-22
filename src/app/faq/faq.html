@@ -1,0 +1,22 @@
+<section id="faqs" class="faq-section">
+  <div class="faq-heading">
+    <p class="eyebrow">FAQS</p>
+    <h2>Questions, answered.</h2>
+    <p>Everything you need to know about CampusVerse in one place.</p>
+  </div>
+
+  <div class="faq-list">
+    @for (faq of faqs; track faq.question) {
+      <article class="faq-item" [class.open]="faq.isOpen">
+        <button type="button" (click)="toggleFaq(faq)">
+          <span>{{ faq.question }}</span>
+          <span class="faq-icon">{{ faq.isOpen ? '−' : '+' }}</span>
+        </button>
+
+        @if (faq.isOpen) {
+          <p>{{ faq.answer }}</p>
+        }
+      </article>
+    }
+  </div>
+</section>

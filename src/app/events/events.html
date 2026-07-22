@@ -1,0 +1,60 @@
+<section id="events" class="events-section">
+  <div class="section-heading">
+    <p class="eyebrow">CAMPUSVERSE EVENTS</p>
+    <h2>Something exciting is always happening.</h2>
+    <p>
+      Discover tech events, learn new skills, and connect with your campus
+      community.
+    </p>
+  </div>
+
+  <div class="event-tabs">
+    <button
+      type="button"
+      [class.active]="activeCategory === 'ongoing'"
+      (click)="selectCategory('ongoing')"
+    >
+      Ongoing
+    </button>
+
+    <button
+      type="button"
+      [class.active]="activeCategory === 'upcoming'"
+      (click)="selectCategory('upcoming')"
+    >
+      Upcoming
+    </button>
+
+    <button
+      type="button"
+      [class.active]="activeCategory === 'past'"
+      (click)="selectCategory('past')"
+    >
+      Past Events
+    </button>
+  </div>
+
+  <div class="events-grid">
+    @for (event of filteredEvents; track event.title) {
+      <article class="event-card">
+        <div class="event-top">
+          <span class="event-label">{{ event.label }}</span>
+          <span class="event-date">{{ event.date }}</span>
+        </div>
+
+        <div class="event-icon">{{ event.icon }}</div>
+
+        <h3>{{ event.title }}</h3>
+        <p>{{ event.description }}</p>
+
+        <div class="event-footer">
+          <span>📍 {{ event.location }}</span>
+
+          <button type="button">
+            {{ activeCategory === 'past' ? 'View highlights' : 'Explore event' }} →
+          </button>
+        </div>
+      </article>
+    }
+  </div>
+</section>

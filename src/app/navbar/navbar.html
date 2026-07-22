@@ -1,0 +1,47 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <a routerLink="/" class="brand" (click)="closeMenu()">
+      <img
+        src="/images/campusverselogo.png"
+        alt="CampusVerse logo"
+        class="navbar-logo"
+      />
+    </a>
+
+    <button
+      type="button"
+      class="menu-button"
+      aria-label="Toggle navigation menu"
+      [attr.aria-expanded]="isMenuOpen"
+      (click)="toggleMenu()"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-content" [class.menu-open]="isMenuOpen">
+      <div class="nav-links">
+        <a
+          routerLink="/"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="closeMenu()"
+        >
+          Home
+        </a>
+
+        <a routerLink="/" fragment="events" (click)="closeMenu()">Events</a>
+        <a routerLink="/" fragment="about" (click)="closeMenu()">About</a>
+        <a routerLink="/" fragment="faqs" (click)="closeMenu()">FAQs</a>
+      </div>
+
+      <div class="auth-links">
+        <a routerLink="/login" class="login" (click)="closeMenu()">Login</a>
+        <a routerLink="/register" class="register" (click)="closeMenu()">
+          Join CampusVerse
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>

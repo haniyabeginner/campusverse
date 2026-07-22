@@ -1,0 +1,83 @@
+:host {
+  display: block;
+  background: #080b1a;
+  color: #f8fafc;
+}
+
+.faq-section {
+  padding: 100px max(4%, calc((100% - 900px) / 2));
+  scroll-margin-top: 76px;
+  background:
+    radial-gradient(circle at 85% 30%, rgba(34, 211, 238, 0.1), transparent 25%),
+    #080b1a;
+}
+
+.faq-heading {
+  max-width: 620px;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #22d3ee;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.7rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.faq-heading > p:last-child {
+  margin: 18px 0 0;
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.faq-list {
+  display: grid;
+  gap: 14px;
+}
+
+.faq-item {
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.8);
+  overflow: hidden;
+}
+
+.faq-item.open {
+  border-color: rgba(34, 211, 238, 0.45);
+}
+
+.faq-item button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px 22px;
+  border: 0;
+  background: transparent;
+  color: #f8fafc;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+}
+
+.faq-icon {
+  color: #22d3ee;
+  font-size: 1.6rem;
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 22px 22px;
+  color: #94a3b8;
+  line-height: 1.7;
+}
